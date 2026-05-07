@@ -118,7 +118,7 @@ export function GoalModal({
             <Input
               id="target"
               type="number"
-              step="1000"
+              step="1"
               min="0"
               placeholder="Enter target amount"
               value={targetAmount}

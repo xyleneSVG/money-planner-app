@@ -128,7 +128,7 @@ export function TransactionModal({
             <Input
               id="amount"
               type="number"
-              step="1000"
+              step="1"
               min="0"
               placeholder="Enter amount"
               value={amount}
